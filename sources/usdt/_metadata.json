@@ -1,0 +1,13 @@
+{
+  "label": "Binance-Peg BEP20USDT",
+  "contractName": "BEP20USDT",
+  "compilerVersion": "v0.5.16+commit.9c3226ce",
+  "evmVersion": "Default",
+  "optimizationUsed": "1",
+  "runs": "200",
+  "licenseType": "Apache-2.0",
+  "isProxy": "0",
+  "implementation": "",
+  "constructorArguments": "",
+  "sourceFileCount": 1
+}

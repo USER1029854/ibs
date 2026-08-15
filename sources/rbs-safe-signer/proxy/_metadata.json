@@ -1,0 +1,13 @@
+{
+  "label": "Safe multisig proxy wired into rbs.initialize()",
+  "contractName": "SafeProxy",
+  "compilerVersion": "v0.7.6+commit.7338295f",
+  "evmVersion": "Default",
+  "optimizationUsed": "0",
+  "runs": "200",
+  "licenseType": "",
+  "isProxy": "0",
+  "implementation": "",
+  "constructorArguments": "",
+  "sourceFileCount": 1
+}

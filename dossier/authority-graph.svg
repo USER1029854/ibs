@@ -1,0 +1,121 @@
+<svg viewBox="0 0 1240 830" role="img" aria-label="IBS token authority graph: minter and rbs proxy EOAs mint into the token; the token pays sell tax to treasury and taxTreasury; the token trades in a PancakeSwap V2 pair verified against the canonical factory" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker>
+<marker id="arrowDim" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" fill-opacity="0.55"/></marker>
+</defs>
+<line x1="210.0" y1="88.0" x2="210.0" y2="168.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(210.0,128.0)">
+<rect x="-92.4" y="-9" width="184.8" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">owns · can upgrade &amp; re-role</text>
+</g>
+<line x1="1030.0" y1="88.0" x2="1030.0" y2="168.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(1030.0,128.0)">
+<rect x="-92.4" y="-9" width="184.8" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">owns · can upgrade &amp; re-role</text>
+</g>
+<line x1="390.0" y1="203.0" x2="420.0" y2="368.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(405.0,285.5)">
+<rect x="-98.5" y="-9" width="197.0" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">mint() — uncapped, MINTER_ROLE</text>
+</g>
+<line x1="850.0" y1="203.0" x2="820.0" y2="368.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(835.0,285.5)">
+<rect x="-98.5" y="-9" width="197.0" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">mint() — uncapped, MINTER_ROLE</text>
+</g>
+<line x1="620.0" y1="238.0" x2="620.0" y2="318.0" class="edge-dim" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.62" stroke-dasharray="6 5" marker-end="url(#arrowDim)"/>
+<g transform="translate(620.0,278.0)">
+<rect x="-71.0" y="-9" width="142.1" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">onlyOwner — dead path</text>
+</g>
+<line x1="1030.0" y1="238.0" x2="1070.0" y2="284.0" class="edge-dim" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.62" stroke-dasharray="6 5" marker-end="url(#arrowDim)"/>
+<g transform="translate(1050.0,261.0)">
+<rect x="-55.8" y="-9" width="111.6" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">initialize() arg</text>
+</g>
+<line x1="420.0" y1="368.0" x2="330.0" y2="502.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(375.0,435.0)">
+<rect x="-83.2" y="-9" width="166.5" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">2.5% of every sell (live)</text>
+</g>
+<line x1="820.0" y1="368.0" x2="910.0" y2="502.0" class="edge-dim" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.62" stroke-dasharray="6 5" marker-end="url(#arrowDim)"/>
+<g transform="translate(865.0,435.0)">
+<rect x="-77.1" y="-9" width="154.3" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">transferTax() self-pull</text>
+</g>
+<line x1="620.0" y1="418.0" x2="620.0" y2="592.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(620.0,505.0)">
+<rect x="-71.0" y="-9" width="142.1" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">holds 43.8% of supply</text>
+</g>
+<line x1="420.0" y1="637.0" x2="500.0" y2="769.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(460.0,703.0)">
+<rect x="-52.8" y="-9" width="105.5" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">registered pair</text>
+</g>
+<line x1="820.0" y1="637.0" x2="740.0" y2="769.0" class="edge" stroke="currentColor" stroke-width="1.6" stroke-opacity="0.9" marker-end="url(#arrow)"/>
+<g transform="translate(780.0,703.0)">
+<rect x="-25.3" y="-9" width="50.6" height="18" class="edge-label-bg"/>
+<text text-anchor="middle" dy="4" class="edge-label">token1</text>
+</g>
+<g class="node node-eoa">
+<rect x="30" y="24" width="360" height="64" rx="9"/>
+<text x="46" y="50.0" class="node-title">EOA — 0x5e19…a91e94</text>
+<text x="46" y="71.0" class="node-sub">ProxyAdmin owner + DEFAULT_ADMIN_ROLE on minter</text>
+</g>
+<g class="node node-eoa">
+<rect x="850" y="24" width="360" height="64" rx="9"/>
+<text x="866" y="50.0" class="node-title">EOA — 0x48cf…6f264</text>
+<text x="866" y="71.0" class="node-sub">ProxyAdmin owner + DEFAULT_ADMIN_ROLE on rbs</text>
+</g>
+<g class="node node-proxy">
+<rect x="30" y="168" width="360" height="70" rx="9"/>
+<text x="46" y="197.0" class="node-title">minter  (TransparentUpgradeableProxy)</text>
+<text x="46" y="218.0" class="node-sub">impl 0x58fb…5f40 — UNVERIFIED bytecode</text>
+</g>
+<g class="node node-proxy">
+<rect x="850" y="168" width="360" height="70" rx="9"/>
+<text x="866" y="197.0" class="node-title">rbs  (TransparentUpgradeableProxy)</text>
+<text x="866" y="218.0" class="node-sub">impl 0x4ead…8239 — UNVERIFIED bytecode</text>
+</g>
+<g class="node node-dead">
+<rect x="497" y="180" width="246" height="58" rx="9"/>
+<text x="513" y="203.0" class="node-title">owner() = 0x000…000</text>
+<text x="513" y="224.0" class="node-sub">RENOUNCED — onlyOwner is dead</text>
+</g>
+<g class="node node-safe">
+<rect x="930" y="284" width="280" height="72" rx="9"/>
+<text x="946" y="314.0" class="node-title">Safe multisig — 25-of-50</text>
+<text x="946" y="335.0" class="node-sub">init arg to rbs · no role detected</text>
+</g>
+<g class="node node-target">
+<rect x="420" y="318" width="400" height="100" rx="9"/>
+<text x="436" y="362.0" class="node-title">IBS  ·  TARGET TOKEN</text>
+<text x="436" y="383.0" class="node-sub">0x255e…fa7cd — supply 1,223,768.50 IBS</text>
+</g>
+<g class="node node-sink">
+<rect x="40" y="470" width="290" height="64" rx="9"/>
+<text x="56" y="496.0" class="node-title">treasury (EOA) — 0xac73…a00e</text>
+<text x="56" y="517.0" class="node-sub">27,924.13 IBS held now</text>
+</g>
+<g class="node node-sink">
+<rect x="910" y="470" width="290" height="64" rx="9"/>
+<text x="926" y="496.0" class="node-title">taxTreasury (EOA) — 0xd9f4…f8702</text>
+<text x="926" y="517.0" class="node-sub">5,538.27 IBS held now</text>
+</g>
+<g class="node node-pool">
+<rect x="420" y="592" width="400" height="90" rx="9"/>
+<text x="436" y="631.0" class="node-title">PAIR  ·  IBS / USDT</text>
+<text x="436" y="652.0" class="node-sub">536,030.92 IBS  +  8,673,747.86 USDT</text>
+</g>
+<g class="node node-ext">
+<rect x="170" y="738" width="330" height="62" rx="9"/>
+<text x="186" y="763.0" class="node-title">PancakeFactory — 0xcA14…50c73</text>
+<text x="186" y="784.0" class="node-sub">verified · canonical · getPair() match</text>
+</g>
+<g class="node node-ext">
+<rect x="740" y="738" width="330" height="62" rx="9"/>
+<text x="756" y="763.0" class="node-title">USDT — 0x55d3…97955</text>
+<text x="756" y="784.0" class="node-sub">verified BEP20USDT (token1)</text>
+</g>
+</svg>
