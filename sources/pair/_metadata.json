@@ -1,0 +1,13 @@
+{
+  "label": "IBS/USDT PancakePair",
+  "contractName": "PancakePair",
+  "compilerVersion": "v0.5.16+commit.9c3226ce",
+  "evmVersion": "Default",
+  "optimizationUsed": "0",
+  "runs": "200",
+  "licenseType": "MIT",
+  "isProxy": "0",
+  "implementation": "",
+  "constructorArguments": "",
+  "sourceFileCount": 1
+}

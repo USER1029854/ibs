@@ -1,0 +1,218 @@
+{
+  "_meta": {
+    "chain": "BNB Smart Chain (BSC), chainId 56",
+    "snapshotBlock": 116120885,
+    "snapshotDate": "2026-08-15",
+    "note": "Individual reads used the node's 'latest' block at call time rather than one pinned historical block, so this reflects a tight window around 2026-08-15T17:25 UTC rather than one atomic instant. Material for actively-traded balances/reserves; immaterial to structural findings (proxy wiring, role closure, factory registration).",
+    "rpcEndpointsUsed": [
+      "https://bsc-dataseed.binance.org/",
+      "https://bsc-dataseed1.defibit.io/"
+    ],
+    "sourceApiUsed": "Etherscan V2 unified API, chainid=56, module=contract only (all other modules returned 'Free API access is not supported for this chain' on the supplied key)"
+  },
+
+  "token": {
+    "address": "0x255e746aBb8D9Acac00d6d023e5E63E3b8DFA7cd",
+    "name": "IBS",
+    "symbol": "IBS",
+    "decimals": 18,
+    "isProxy": false,
+    "owner": "0x0000000000000000000000000000000000000000",
+    "pendingOwner": "0x0000000000000000000000000000000000000000",
+    "totalSupply_raw": "1223768499221014368288714",
+    "totalSupply_formatted": "1,223,768.499221",
+    "minter": "0xe72a413864b8f795f2a1c2de4176e4be9bf56f34",
+    "rbs": "0xcba922f6aff0ec8cb0703d44249456ef779a394c",
+    "treasury": "0xac739056e611d639abeb0b9a87da38bd297ba00e",
+    "taxTreasury": "0xd9f49fa9d8376041093dda76baaf02c3221f8702",
+    "longGovernanceRatio": 0,
+    "shortGovernanceRatio": 250,
+    "bpsDenominator": 10000,
+    "longGovernanceList_pair": true,
+    "shortGovernanceList_pair": true,
+    "whitelist_pair": false,
+    "getRoleAdmin_MINTER_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "getRoleAdmin_TAXER_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "roleConstants": {
+      "MINTER_ROLE": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+      "TAXER_ROLE": "0x2fda9f86653a6f94edb36dd5dbdedb0b4f3ef7ab689f142edef1dc0fadb46b8a"
+    },
+    "hasRole_MINTER_ROLE": {
+      "minter_proxy": true,
+      "rbs_proxy": true,
+      "treasury": false,
+      "taxTreasury": false,
+      "minterAdminOwnerEOA": false,
+      "rbsAdminOwnerEOA": false,
+      "pair": false
+    },
+    "hasRole_TAXER_ROLE": {
+      "minter_proxy": false,
+      "rbs_proxy": false,
+      "treasury": false,
+      "taxTreasury": false,
+      "minterAdminOwnerEOA": false,
+      "rbsAdminOwnerEOA": false,
+      "pair": false
+    },
+    "hasRole_DEFAULT_ADMIN_ROLE": {
+      "safeMultisig_0x5bb0d5cb": false
+    },
+    "balanceOf": {
+      "pair": "536030916411999123157438",
+      "treasury": "27924125507782947126312",
+      "taxTreasury": "5538270190117186166715",
+      "dead_0x...dEaD": "3141161280382810310804",
+      "tokenContractItself": "2000000000000000000",
+      "minter_proxy": "0",
+      "rbs_proxy": "0",
+      "minter_implementation": "0",
+      "rbs_implementation": "0",
+      "minter_proxyAdmin": "0",
+      "rbs_proxyAdmin": "0",
+      "mintTo_genesisWallet_0x5e1913f1": "0",
+      "pancakeFactory": "0",
+      "pancakeFeeTo": "0",
+      "rbsSafeMultisig_0x5bb0d5cb": "0",
+      "unattributed_raw": "651132030109278549631427",
+      "unattributed_pct": "53.21%"
+    },
+    "constructorArgs": {
+      "name": "IBS",
+      "symbol": "IBS",
+      "totalSupply_initial": "500000000000000000000000",
+      "minter_": "0xe72a413864b8f795f2a1c2de4176e4be9bf56f34",
+      "rbs_": "0xcba922f6aff0ec8cb0703d44249456ef779a394c",
+      "treasury_": "0xac739056e611d639abeb0b9a87da38bd297ba00e",
+      "taxTreasury_": "0xd9f49fa9d8376041093dda76baaf02c3221f8702",
+      "mintTo": "0x5e1913f150ac343a6fe04aa87c1e487a29a91e94"
+    },
+    "mintedSinceDeploy_raw": "723768499221014368288714",
+    "mintedSinceDeploy_pct_of_current_supply": "59.14%",
+    "supplyGrowthMultiple": 2.448
+  },
+
+  "minter": {
+    "proxyAddress": "0xe72a413864b8f795f2a1c2de4176e4be9bf56f34",
+    "proxyPattern": "OpenZeppelin TransparentUpgradeableProxy (immutable-admin variant), solc 0.8.28",
+    "implementation_eip1967slot": "0x58fbfda8434bf5cad1269d243253025521375f40",
+    "implementation_verified": false,
+    "implementation_runtimeBytecodeSize": 3423,
+    "proxyAdmin_embeddedImmutable": "0xc375582690cbbc4e8cabce0fb293ac29f42f29c4",
+    "proxyAdmin_verified": false,
+    "proxyAdmin_runtimeBytecodeSize": 1018,
+    "proxyAdmin_owner": "0x5e1913f150ac343a6fe04aa87c1e487a29a91e94",
+    "proxyAdmin_ownerIsContract": false,
+    "supportsInterface_ERC165": true,
+    "supportsInterface_AccessControl": true,
+    "paused": false,
+    "hasRole_DEFAULT_ADMIN_ROLE": {
+      "0x5e1913f150ac343a6fe04aa87c1e487a29a91e94_minterAdminOwner": true,
+      "0x48cfc6aa1cae1101d32eb2fe1f861325beb6f264_rbsAdminOwner": false
+    },
+    "constructorArguments": "not recorded by Etherscan for this address (empty field) - could not decode an initializer call the way rbs's was decoded",
+    "bnbBalance_of_adminOwnerEOA": 0.009246225840081631
+  },
+
+  "rbs": {
+    "proxyAddress": "0xcba922f6aff0ec8cb0703d44249456ef779a394c",
+    "proxyPattern": "OpenZeppelin TransparentUpgradeableProxy (immutable-admin variant), solc 0.8.28",
+    "implementation_eip1967slot": "0x4ead3166417a599d38b4416f2769e8a9baf68239",
+    "implementation_verified": false,
+    "implementation_runtimeBytecodeSize": 5461,
+    "proxyAdmin_embeddedImmutable": "0x115f350bfe167e165f11dfd25e17d7f83ad7c275",
+    "proxyAdmin_verified": false,
+    "proxyAdmin_runtimeBytecodeSize": 1018,
+    "proxyAdmin_owner": "0x48cfc6aa1cae1101d32eb2fe1f861325beb6f264",
+    "proxyAdmin_ownerIsContract": false,
+    "supportsInterface_ERC165": true,
+    "supportsInterface_AccessControl": true,
+    "paused": false,
+    "hasRole_DEFAULT_ADMIN_ROLE": {
+      "0x48cfc6aa1cae1101d32eb2fe1f861325beb6f264_rbsAdminOwner": true,
+      "0x5e1913f150ac343a6fe04aa87c1e487a29a91e94_minterAdminOwner": false,
+      "0x5bb0d5cb2276a054d933b14d023a2063cf8f28ce_safeMultisig": false
+    },
+    "bnbBalance_of_adminOwnerEOA": 0.0498936699517977,
+    "constructorArguments_decoded": {
+      "_logic": "0x4ead3166417a599d38b4416f2769e8a9baf68239",
+      "initialOwner": "0x48cfc6aa1cae1101d32eb2fe1f861325beb6f264",
+      "_data_selector": "0xc4d66de8",
+      "_data_function": "initialize(address)",
+      "_data_arg0": "0x5bb0d5cb2276a054d933b14d023a2063cf8f28ce",
+      "note": "the sole initializer argument is a Safe multisig proxy - see rbsSafeSigner block below. It holds no on-chain role detected on rbs or Token, so its exact functional use inside rbs's unverified implementation is not confirmed - only that it was deliberately wired in at deploy time and is not the zero address."
+    }
+  },
+
+  "rbsSafeSigner": {
+    "description": "Address passed as rbs's sole initialize(address) argument at deploy time. A genuine, verified Safe (formerly Gnosis Safe) multisig - not related to minter's admin EOA or any other address already in this graph.",
+    "proxyAddress": "0x5bb0d5cb2276a054d933b14d023a2063cf8f28ce",
+    "proxyContractName_verified": "SafeProxy",
+    "masterCopy_singleton": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+    "singletonContractName_verified": "SafeL2",
+    "safeVersion": "1.4.1",
+    "threshold": 25,
+    "ownerCount": 50,
+    "nonce_txExecutedSoFar": 6,
+    "bnbBalance": 0.005000001,
+    "tokenBalanceOf_IBS": "0",
+    "holdsAnyRoleOnTokenOrRbs": false,
+    "overlapWithOtherKnownAddressesInGraph": false,
+    "ownersFile": "./rbs-safe-signer-owners.json"
+  },
+
+  "treasury": {
+    "address": "0xac739056e611d639abeb0b9a87da38bd297ba00e",
+    "isContract": false,
+    "role": "Fixed sell-tax (and, if ever re-enabled, buy-tax) destination on Token. Owner-settable pre-renunciation, frozen now.",
+    "ibsBalance": "27924125507782947126312",
+    "bnbBalance": 0.00197065385
+  },
+
+  "taxTreasury": {
+    "address": "0xd9f49fa9d8376041093dda76baaf02c3221f8702",
+    "isContract": false,
+    "role": "Destination for Token.transferTax() - TAXER_ROLE gated, self-pull only.",
+    "ibsBalance": "5538270190117186166715",
+    "bnbBalance": 0.002,
+    "balanceOrigin": "untraced - could be genuine transferTax() proceeds from an unidentified TAXER_ROLE holder, or an ordinary incoming transfer unrelated to the tax mechanism"
+  },
+
+  "pair": {
+    "address": "0x2a4B99A9c4544D35e8D266111c50B67fEA01d53d",
+    "contractName_verified": "PancakePair",
+    "isProxy": false,
+    "token0": "0x255e746aBb8D9Acac00d6d023e5E63E3b8DFA7cd",
+    "token1": "0x55d398326f99059fF775485246999027B3197955",
+    "token1_contractName_verified": "BEP20USDT",
+    "factory": "0xcA143Ce32Fe78f1f7019d7d551a6402fC5350c73",
+    "factory_contractName_verified": "PancakeFactory",
+    "factory_getPair_IBS_USDT": "0x2a4b99a9c4544d35e8d266111c50b67fea01d53d",
+    "factory_getPair_matchesGivenPairAddress": true,
+    "factory_allPairsLength": 2680297,
+    "factory_feeTo": "0x0ed943ce24baebf257488771759f9bf482c39706",
+    "factory_feeToSetter": "0xceba60280fb0ecd9a5a26a1552b90944770a4a0e",
+    "getReserves_reserve0_IBS": "536030916411999123157438",
+    "getReserves_reserve1_USDT": "8673747862921664252799609",
+    "getReserves_blockTimestampLast": 1786814744,
+    "getReserves_blockTimestampLast_iso": "2026-08-15T17:25:44Z",
+    "balanceOf_pair_IBS_actual": "536030916411999123157438",
+    "balanceOf_pair_USDT_actual": "8673747862921664252799609",
+    "reservesMatchActualBalances": true,
+    "impliedPrice_USDT_per_IBS": 16.1814,
+    "kLast": "4649333371108085560402679723944923184290881424640",
+    "otherPancakeV2PairsChecked": {
+      "IBS_WBNB": "0x0000000000000000000000000000000000000000",
+      "IBS_BUSD": "0x0000000000000000000000000000000000000000"
+    },
+    "lpToken_totalSupply": "2125585544954790248837003",
+    "lpToken_balanceOf_dead_0x...dEaD": "911789449379625142412709",
+    "lpToken_balanceOf_zero_0x0": "1213796095575165106424294",
+    "lpToken_balanceOf_treasury": "0",
+    "lpToken_balanceOf_taxTreasury": "0",
+    "lpToken_balanceOf_minterAdminOwner": "0",
+    "lpToken_balanceOf_rbsAdminOwner": "0",
+    "lpToken_deadPlusZero_equals_totalSupply_exactly": true,
+    "lpTokens_100pct_burned": true
+  }
+}

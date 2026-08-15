@@ -1,0 +1,13 @@
+{
+  "label": "PancakeSwap V2 Factory",
+  "contractName": "PancakeFactory",
+  "compilerVersion": "v0.5.16+commit.9c3226ce",
+  "evmVersion": "Default",
+  "optimizationUsed": "0",
+  "runs": "200",
+  "licenseType": "MIT",
+  "isProxy": "0",
+  "implementation": "",
+  "constructorArguments": "000000000000000000000000412febf6be0ca21209cab443143f01c7131c10f8",
+  "sourceFileCount": 1
+}

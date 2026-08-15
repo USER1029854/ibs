@@ -1,0 +1,13 @@
+{
+  "label": "minter TransparentUpgradeableProxy shell",
+  "contractName": "TransparentUpgradeableProxy",
+  "compilerVersion": "v0.8.28+commit.7893614a",
+  "evmVersion": "cancun",
+  "optimizationUsed": "1",
+  "runs": "200",
+  "licenseType": "MIT",
+  "isProxy": "1",
+  "implementation": "0x58fbfda8434bf5cad1269d243253025521375f40",
+  "constructorArguments": "",
+  "sourceFileCount": 13
+}

@@ -1,0 +1,13 @@
+{
+  "label": "SafeL2 v1.4.1 singleton (masterCopy) behind the Safe proxy",
+  "contractName": "SafeL2",
+  "compilerVersion": "v0.7.6+commit.7338295f",
+  "evmVersion": "istanbul",
+  "optimizationUsed": "0",
+  "runs": "200",
+  "licenseType": "GNU LGPLv3",
+  "isProxy": "0",
+  "implementation": "",
+  "constructorArguments": "",
+  "sourceFileCount": 17
+}
